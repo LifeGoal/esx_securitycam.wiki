@@ -1,4 +1,4 @@
-# Enable / Disable HUD
+# Change marker distance
 _100.0 by default_
 
 This option reglates how long of a distance you can be to see the marker. Lower number = You must be closer. Higher number = You can be longer from the marker to see it.
